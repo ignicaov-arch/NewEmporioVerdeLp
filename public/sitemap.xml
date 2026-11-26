@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://newemporioverdelp.pages.dev/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://newemporioverdelp.pages.dev/img/hero-jardim.webp</image:loc>
+      <image:title>Empório Verde · Paisagismo e Garden Center em Lagoa da Prata</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://newemporioverdelp.pages.dev/img/sobre-viveiro.webp</image:loc>
+      <image:title>Viveiro de Mudas e Fachada Empório Verde em Lagoa da Prata MG</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newemporioverdelp.pages.dev/linkbio</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://newemporioverdelp.pages.dev/img/obra-1-vasos.webp</image:loc>
+      <image:title>Vasos em cerâmica, cimento e polietileno no Empório Verde</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newemporioverdelp.pages.dev/privacidade</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newemporioverdelp.pages.dev/termos</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+</urlset>
