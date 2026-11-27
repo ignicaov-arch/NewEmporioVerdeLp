@@ -6,12 +6,11 @@ gsap.registerPlugin(ScrollTrigger);
 export function initLinkBioMotion(): () => void {
   const ctx = gsap.context(() => {
     gsap.from('.bio-stagger', {
-      opacity: 0,
-      y: 20,
-      duration: 0.72,
-      stagger: 0.055,
+      y: 16,
+      duration: 0.65,
+      stagger: 0.05,
       ease: 'power3.out',
-      clearProps: 'transform,opacity'
+      clearProps: 'transform'
     });
 
     gsap.to('.bio-cover__img', {

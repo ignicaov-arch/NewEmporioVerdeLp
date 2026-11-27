@@ -1,0 +1,125 @@
+{
+  "verified": true,
+  "placeId": "",
+  "dataId": "0x94b37990ea64290b:0x6d96d8673c85f658",
+  "businessName": "Empório Verde",
+  "fetchLimit": 50,
+  "displayLimit": 20,
+  "rating": 4.5,
+  "userRatingCount": 19,
+  "updatedAt": "2026-11-27T17:45:00.000Z",
+  "reviews": [
+    {
+      "reviewId": "emporio-verde-gmn-geraldo-magela-2026-07",
+      "authorName": "Geraldo Magela",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "4 avaliações · Google Maps",
+      "rating": 5,
+      "text": "lugar agradável e ótimo atendimento.\nÓtimo para adquirir novas planilhas.",
+      "relativeTime": "há 4 meses",
+      "publishTime": "2026-07-26T12:00:00.000Z"
+    },
+    {
+      "reviewId": "emporio-verde-gmn-guilherme-guilherme-2026-04",
+      "authorName": "Guilherme Guilherme",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação verificada · Google Maps",
+      "rating": 5,
+      "text": "Melhor loja da região, excelente atendimento, preço muito bom e produtos de excelente qualidade 👏👏👏👏👏👏👏👏👏👏",
+      "relativeTime": "há 7 meses",
+      "publishTime": "2026-04-26T12:00:00.000Z"
+    },
+    {
+      "reviewId": "emporio-verde-gmn-carol-costa-2025-11",
+      "authorName": "Carol Costa",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "Local Guide · Google Maps",
+      "rating": 5,
+      "text": "Adoro a loja, tem tudo que um amante de plantas procura, as meninas são ótimas, super atenciosas!",
+      "relativeTime": "há 1 ano",
+      "publishTime": "2025-11-26T12:00:00.000Z"
+    },
+    {
+      "reviewId": "emporio-verde-gmn-laura-julia-silva-2024-11",
+      "authorName": "Laura Julia Silva",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação verificada · Google Maps",
+      "rating": 5,
+      "text": "Uma das melhores lojas para vc comprar planta as plantas e lindas demais e tbm eles faz jardim na sua casa e tudo uma maravilha",
+      "relativeTime": "há 2 anos",
+      "publishTime": "2024-11-26T12:00:00.000Z"
+    },
+    {
+      "reviewId": "emporio-verde-gmn-alan-gabriel-teixeira-2024-10",
+      "authorName": "Alan Gabriel Teixeira",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "Local Guide · Google Maps",
+      "rating": 5,
+      "text": "Melhor loja de lagoa e região para flores,aranjos e plantas em geral! Atendimento top e o serviço muito profissional!",
+      "relativeTime": "há 2 anos",
+      "publishTime": "2024-10-15T12:00:00.000Z"
+    }
+  ],
+  "recentPool": [
+    {
+      "reviewId": "emporio-verde-gmn-geraldo-magela-2026-07",
+      "authorName": "Geraldo Magela",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "4 avaliações · Google Maps",
+      "rating": 5,
+      "text": "lugar agradável e ótimo atendimento.\nÓtimo para adquirir novas planilhas.",
+      "relativeTime": "há 4 meses",
+      "publishTime": "2026-07-26T12:00:00.000Z"
+    },
+    {
+      "reviewId": "emporio-verde-gmn-guilherme-guilherme-2026-04",
+      "authorName": "Guilherme Guilherme",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação verificada · Google Maps",
+      "rating": 5,
+      "text": "Melhor loja da região, excelente atendimento, preço muito bom e produtos de excelente qualidade 👏👏👏👏👏👏👏👏👏👏",
+      "relativeTime": "há 7 meses",
+      "publishTime": "2026-04-26T12:00:00.000Z"
+    },
+    {
+      "reviewId": "emporio-verde-gmn-carol-costa-2025-11",
+      "authorName": "Carol Costa",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "Local Guide · Google Maps",
+      "rating": 5,
+      "text": "Adoro a loja, tem tudo que um amante de plantas procura, as meninas são ótimas, super atenciosas!",
+      "relativeTime": "há 1 ano",
+      "publishTime": "2025-11-26T12:00:00.000Z"
+    },
+    {
+      "reviewId": "emporio-verde-gmn-laura-julia-silva-2024-11",
+      "authorName": "Laura Julia Silva",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação verificada · Google Maps",
+      "rating": 5,
+      "text": "Uma das melhores lojas para vc comprar planta as plantas e lindas demais e tbm eles faz jardim na sua casa e tudo uma maravilha",
+      "relativeTime": "há 2 anos",
+      "publishTime": "2024-11-26T12:00:00.000Z"
+    },
+    {
+      "reviewId": "emporio-verde-gmn-alan-gabriel-teixeira-2024-10",
+      "authorName": "Alan Gabriel Teixeira",
+      "authorUri": "https://www.google.com/search?kgmid=/g/11rjqmnc1w",
+      "authorPhoto": "",
+      "guideBadge": "Local Guide · Google Maps",
+      "rating": 5,
+      "text": "Melhor loja de lagoa e região para flores,aranjos e plantas em geral! Atendimento top e o serviço muito profissional!",
+      "relativeTime": "há 2 anos",
+      "publishTime": "2024-10-15T12:00:00.000Z"
+    }
+  ]
+}

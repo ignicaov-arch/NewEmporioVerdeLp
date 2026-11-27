@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --marfim: #f5f3ec;
   --papel: #eaece3;
   --floresta: #12261c;
@@ -10,6 +11,9 @@
   --texto-suave: #4f5d53;
   --linha: rgba(21, 32, 25, 0.14);
   --linha-clara: rgba(245, 243, 236, 0.22);
+  --scrollbar-thumb: #4f5d53;
+  --scrollbar-track: #eaece3;
+  accent-color: var(--verde-oliva);
 
   --fonte-titulo: 'Cormorant Garamond', Georgia, serif;
   --fonte-texto: 'Jost', system-ui, -apple-system, sans-serif;
@@ -25,12 +29,44 @@
 }
 
 html {
-  scrollbar-width: none;
+  scrollbar-width: auto;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  scrollbar-gutter: stable;
   -webkit-text-size-adjust: 100%;
 }
 
-html::-webkit-scrollbar {
-  display: none;
+.ui-scroll-area {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  html,
+  .ui-scroll-area {
+    scrollbar-width: auto;
+  }
+
+  html::-webkit-scrollbar,
+  .ui-scroll-area::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  html::-webkit-scrollbar-track,
+  .ui-scroll-area::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+    border-radius: 9999px;
+  }
+
+  html::-webkit-scrollbar-thumb,
+  .ui-scroll-area::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 9999px;
+    border: 2px solid var(--scrollbar-track);
+  }
 }
 
 body {
@@ -44,7 +80,6 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: clip;
-  -ms-overflow-style: none;
 }
 
 body.menu-locked {
@@ -156,4 +191,30 @@ button, input, select, textarea {
 [data-motion="reduced"] .data__foto img {
   transform: none !important;
   animation: none !important;
+}
+
+.ui-select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 2.75rem 0.75rem 1rem;
+  font-size: 16px;
+  line-height: 1.4;
+  appearance: none;
+  cursor: pointer;
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+  background-size: 16px 16px;
+}
+
+@supports (appearance: base-select) {
+  .ui-select,
+  .ui-select::picker(select) {
+    appearance: base-select;
+  }
+
+  .ui-select::picker(select) {
+    border-radius: 14px;
+    padding: 6px;
+    box-shadow: 0 18px 42px -12px rgba(0, 0, 0, 0.28);
+  }
 }

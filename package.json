@@ -11,7 +11,9 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
-    "optimize:images": "node scripts/optimize_images.mjs"
+    "optimize:images": "node scripts/optimize_images.mjs",
+    "sync:reviews": "node scripts/sync_google_reviews.mjs",
+    "audit:visual": "node scripts/audit_visual_legibility.mjs"
   },
   "dependencies": {
     "gsap": "^3.12.7",

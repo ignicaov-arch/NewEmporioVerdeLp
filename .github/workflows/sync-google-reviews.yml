@@ -1,0 +1,43 @@
+name: Sync Google Reviews 5 Stars
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-reviews:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - name: Sync latest 50 Google reviews and keep latest 20 five-star reviews
+        env:
+          GOOGLE_DATA_ID: '0x94b37990ea64290b:0x6d96d8673c85f658'
+          GOOGLE_PLACE_ID: ${{ secrets.GOOGLE_PLACE_ID }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          OUTSCRAPER_API_KEY: ${{ secrets.OUTSCRAPER_API_KEY }}
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+          SITE_DOMAIN: 'newemporioverdelp.pages.dev'
+          SITE_NAME_TOKEN: 'emporio verde'
+          SITE_CITY: 'lagoa da prata'
+          SITE_PHONE_DIGITS: '37991285523'
+          FETCH_LIMIT: '50'
+          DISPLAY_LIMIT: '20'
+        run: npm run sync:reviews
+      - name: Commit updated reviews snapshot if changed
+        run: |
+          if [ -n "$(git status --porcelain public/data/google-reviews.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data/google-reviews.json
+            git commit -m "chore(data): atualizar ultimas 20 avaliacoes 5 estrelas do Google"
+            git push
+          fi

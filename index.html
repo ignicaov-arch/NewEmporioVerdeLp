@@ -29,6 +29,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/src/styles/tokens.css">
   <link rel="stylesheet" href="/src/styles/home.css">
+  <link rel="stylesheet" href="/src/styles/testimonials.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -203,7 +204,7 @@
       <a href="#duvidas">Dúvidas</a>
       <a href="/linkbio">Link Bio</a>
     </nav>
-    <a class="marca-lockup" href="#inicio" aria-label="Empório Verde, voltar ao início" style="color: #12261c;">
+    <a class="marca-lockup" href="#inicio" aria-label="Empório Verde, voltar ao início" style="color: currentColor;">
       <svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
         <rect width="64" height="64" rx="14" fill="#12261c"/>
         <path d="M32 50V29" stroke="#f5f3ec" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
@@ -469,24 +470,39 @@
   </section>
 
   <!-- ============ DEPOIMENTOS ============ -->
-  <section class="secao" id="depoimentos">
+  <section
+    class="secao testimonials-section"
+    id="depoimentos"
+    aria-label="Avaliações 5 estrelas verificadas no Google"
+    data-google-reviews
+    data-reviews-layout="dual"
+    data-max-reviews="20"
+  >
     <div class="max-w-7xl">
-      <p class="sobrelinha sobrelinha--centro">Avaliações verificadas no Google</p>
-      <div class="depoimentos">
-        <blockquote class="depo depo--grande revela">
-          <p>“Uma das melhores lojas para você comprar planta. As plantas são lindas demais e também fazem jardim na sua casa, tudo uma maravilha.”</p>
-          <footer>Laura Julia Silva · Avaliação 5 estrelas no Google</footer>
-        </blockquote>
-        <blockquote class="depo revela">
-          <p>“Melhor loja de Lagoa da Prata e região para flores, arranjos e plantas em geral. Atendimento excelente e serviço muito profissional.”</p>
-          <footer>Alan Gabriel Teixeira · Local Guide no Google</footer>
-        </blockquote>
-        <blockquote class="depo revela">
-          <p>“Adoro a loja, tem tudo que um amante de plantas procura. A equipe é ótima e super atenciosa.”</p>
-          <footer>Carol Costa · Local Guide no Google</footer>
-        </blockquote>
+      <div class="cabeca cabeca--centro">
+        <p class="sobrelinha sobrelinha--centro">Avaliações verificadas no Google</p>
+        <h2 class="titulo-l">Quem comprou, plantou <em>e recomenda</em></h2>
+        <div class="testimonials-badge-wrap">
+          <span class="testimonials-badge" data-reviews-badge>Avaliações Google · 4,5 ★ (19 no Google)</span>
+        </div>
       </div>
-      <p class="nota-google">Nota média 4,5 de 5 estrelas em 19 avaliações reais no Google · <a href="https://www.google.com/search?kgmid=/g/11rjqmnc1w" target="_blank" rel="noopener noreferrer">Ler avaliações no Google</a></p>
+    </div>
+
+    <div class="testimonials-marquee-container">
+      <div class="marquee-row marquee-ltr">
+        <div class="marquee-track" data-reviews-row="1"></div>
+      </div>
+      <div class="marquee-row marquee-rtl">
+        <div class="marquee-track" data-reviews-row="2"></div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl">
+      <div class="reviews-static-grid" data-reviews-static hidden></div>
+      <p class="nota-google">
+        Nota média 4,5 de 5 estrelas em 19 avaliações reais no Google ·
+        <a href="https://www.google.com/search?kgmid=/g/11rjqmnc1w" target="_blank" rel="noopener noreferrer">Ler avaliações no Google</a>
+      </p>
     </div>
   </section>
 
@@ -539,7 +555,7 @@
       </div>
       <form class="consulta revela" id="consulta" aria-label="Solicitar orçamento pelo WhatsApp" novalidate>
         <label for="campo-servico">O que você procura
-          <select id="campo-servico" name="servico" required>
+          <select class="ui-select" id="campo-servico" name="servico" required>
             <option value="">Selecione uma opção</option>
             <option value="mudas e vasos na loja">Mudas ornamentais, frutíferas ou vasos</option>
             <option value="um projeto de paisagismo residencial">Projeto de paisagismo residencial</option>
@@ -606,6 +622,24 @@
       <path fill-rule="evenodd" clip-rule="evenodd" d="M20.463 3.486C18.212 1.233 15.215 0 12.032 0 5.449 0 .093 5.355.093 11.938c0 2.103.55 4.157 1.595 5.967L0 24l6.257-1.642c1.745.952 3.712 1.455 5.77 1.456h.005c6.58 0 11.937-5.356 11.938-11.94 0-3.186-1.238-6.182-3.507-8.388zM12.033 21.8c-1.785 0-3.535-.48-5.06-1.386l-.363-.215-3.762.987 1.004-3.668-.236-.376c-.996-1.585-1.522-3.415-1.522-5.204 0-5.474 4.454-9.927 9.933-9.927 2.65 0 5.143 1.033 7.018 2.91 1.875 1.877 2.907 4.37 2.907 7.025 0 5.474-4.454 9.93-9.932 9.93zm5.446-7.44c-.298-.15-1.764-.87-2.037-.97-.274-.1-.473-.15-.672.15-.2.298-.77 1.97-.945 1.168-.174.198-.348.223-.646.074-.298-.15-1.26-.464-2.4-1.48-.887-.79-1.486-1.768-1.66-2.067-.174-.298-.018-.46.13-.608.134-.134.298-.348.448-.522.149-.174.199-.298.298-.497.1-.2.05-.373-.025-.522-.075-.15-.672-1.62-.92-2.217-.243-.584-.49-.505-.673-.514-.174-.01-.373-.01-.572-.01-.199 0-.522.075-.796.373s-1.044 1.02-1.044 2.487c0 1.467 1.069 2.884 1.218 3.083.149.199 2.103 3.21 5.094 4.502.712.308 1.268.492 1.701.63.715.228 1.365.196 1.88.119.573-.086 1.764-.721 2.013-1.417.248-.696.248-1.293.174-1.417-.075-.124-.274-.199-.572-.348z"/>
     </svg>
   </a>
+</div>
+
+<div class="review-lightbox-modal" id="reviewLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Avaliação de cliente no Google Maps">
+  <div class="review-lightbox-backdrop" id="reviewLightboxBackdrop"></div>
+  <div class="review-lightbox-container">
+    <button type="button" class="review-lightbox-close" id="reviewLightboxClose" aria-label="Fechar avaliação">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+      </svg>
+    </button>
+    <div class="review-lightbox-card ui-scroll-area">
+      <div class="review-lightbox-header">
+        <span class="review-lightbox-badge">Avaliação Real · Google Maps</span>
+      </div>
+      <div class="review-lightbox-rich" id="reviewLightboxRich"></div>
+      <p class="review-lightbox-hint">Clique fora ou aperte ESC para fechar</p>
+    </div>
+  </div>
 </div>
 
 <div class="cookie-banner" id="cookie-banner" hidden role="region" aria-label="Aviso de privacidade e cookies">

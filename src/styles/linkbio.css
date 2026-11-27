@@ -283,11 +283,22 @@
   flex-direction: column;
   height: 22px;
   line-height: 22px;
+  overflow: hidden;
   transition: transform 0.25s var(--ease-cinematic);
 }
 
+.btn-copy__slider span {
+  flex: none;
+  height: 22px;
+  line-height: 22px;
+}
+
+.btn-copy[data-copy-status="copied"] .btn-copy__slider span:first-child {
+  margin-top: -22px;
+}
+
 .btn-copy[data-copy-status="copied"] .btn-copy__slider {
-  transform: translateY(-22px);
+  transform: none;
 }
 
 .bio-footer {
